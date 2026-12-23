@@ -1,0 +1,1 @@
+venv/\n.venv/\n__pycache__/\n*.py[cod]\ntask_manager.db\n.env\n
